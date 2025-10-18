@@ -1,0 +1,7 @@
+{
+  "name": "HSE English App",
+  "description": "A comprehensive English learning application with vocabulary, pronunciation practice, listening exercises, quizzes, statistics, and an AI conversation partner. All data is stored locally in your browser.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
